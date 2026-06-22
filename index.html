@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title id="siteTitle">Pi-MegaMart: Secure Admin & Live Price Tracker Platform</title>
+    <title id="siteTitle">Pi-MegaMart: Secure Web3 Shop & Live GCV Price Tracker</title>
     <!-- Tailwind CSS for modern responsive styling -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -568,7 +568,7 @@
             <h3 class="text-xl font-bold heading-font text-white"><i class="fa-solid fa-share-nodes text-pigold"></i> বন্ধুদের সাথে শেয়ার করুন</h3>
             <p class="text-sm text-slate-400">এই পাই-মেগামার্ট অ্যাপটির লিংক কপি করে আপনার পাই সার্কেল বা বন্ধুদের মেসেঞ্জারে এখনই ছড়িয়ে দিন!</p>
             <div class="flex gap-2">
-                <input type="text" id="shareUrlInput" value="pi://pi-megamart.app" readonly class="w-full bg-pipurple-dark/50 border border-white/10 rounded-xl px-4 py-2 text-sm text-pigold font-mono focus:outline-none">
+                <input type="text" id="shareUrlInput" value="https://pimegamart.vercel.app/" readonly class="w-full bg-pipurple-dark/50 border border-white/10 rounded-xl px-4 py-2 text-sm text-pigold font-mono focus:outline-none">
                 <button onclick="copyShareLink()" class="bg-pigold hover:bg-pigold-light text-pipurple-dark font-bold px-4 rounded-xl text-sm transition">Copy</button>
             </div>
             <div id="toastMsg" class="hidden text-xs text-green-400 font-bold bg-green-500/10 p-2.5 rounded-lg border border-green-500/20 text-center animate-bounce">
@@ -861,7 +861,7 @@
         // Apply global configuration styles and texts
         function applyConfigToUI() {
             // App names
-            document.getElementById('siteTitle').textContent = currentConfig.appName + ": Secure Admin & Live Price Tracker Platform";
+            document.getElementById('siteTitle').textContent = currentConfig.appName + ": Pi-MegaMart: Secure Web3 Shop & Live GCV Price Tracker";
             document.getElementById('appNameDisplay').innerHTML = currentConfig.appName.replace("Pi-", "Pi-<span class='text-pigold'>") + "</span>";
             document.getElementById('footerAppTitle').textContent = currentConfig.appName + " Project Hub";
             
